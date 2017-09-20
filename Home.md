@@ -1,4 +1,4 @@
-# Wiki (v 1.03)
+# Wiki (v 1.04)
 
 * Documentación
   * Todas las slides de las clases del cursado están disponibles desde 'Clases (cursado)'

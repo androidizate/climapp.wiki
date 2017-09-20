@@ -23,4 +23,5 @@
   * Clase 8: Persistencia
     * __[Persistencia](https://docs.google.com/presentation/d/1aP9U_dGY1QUAxnk-UsPt9WMnCmi2lX7ISsO-pYNuwq0/edit#slide=id.g23ae420e28_0_0)__
   * Clase 9: ORM
+    * __[ORM](https://docs.google.com/presentation/d/1THKq_ypj1deS25jYjFbthvGb6MYNlec3ojChLF8kUdI/edit#slide=id.g23ae420e28_0_0)__
   * Clase 10: MVP
